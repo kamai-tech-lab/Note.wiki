@@ -17,6 +17,7 @@
 |ライブラリ名|備考|
 |:----------|:---|
 |[DirectXMesh](https://github.com/microsoft/DirectXMesh)|DirectX用メッシュ最適化|
+|[glTF](https://www.khronos.org/gltf/)|glTF(GL Transmission Format) is a royalty-free specification for the efficient transmission and loading of 3D scenes and models by applications.|
 |[FBX](https://www.autodesk.com/products/fbx/overview)|FBX形式をつかった相互運用|
 |[Alembic](https://github.com/alembic/alembic)|Alembic is an open framework for storing and sharing scene data that includes a C++ library, a file format, and client plugins and applications.|
 |[OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv)|OpenSubdiv is a set of open source libraries that implement high performance subdivision surface (subdiv) evaluation on massively parallel CPU and GPU architectures.|
