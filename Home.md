@@ -1,3 +1,3 @@
 Welcome to the Note wiki!
 
-[ゲーム開発に有用そうなライブラリ](https://github.com/kamai-tech-lab/Note/wiki/Libraries)
+[ゲーム開発向けライブラリ](https://github.com/kamai-tech-lab/Note/wiki/Libraries)
