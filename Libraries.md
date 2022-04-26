@@ -58,7 +58,7 @@
 |[PhysX](https://github.com/NVIDIAGameWorks/PhysX)|かつては拡張ボードも存在した剛体物理ライブラリ。2018/12/3以降OSS化|
 |[Bullet](https://github.com/bulletphysics/bullet3)|Real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.|
 |[ReactPhysics3D](https://www.reactphysics3d.com/)|ReactPhysics3D is a C++ physics engine library that can be used in 3D simulations and games.|
-
+|[JoltPhysics](https://github.com/jrouwe/JoltPhysics)|『Horizon Forbidden West』で採用されたオープンソース物理エンジン|
 ## Compress
 |ライブラリ名|備考|
 |:----------|:---|
